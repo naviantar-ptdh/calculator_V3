@@ -561,7 +561,7 @@ def main():
                 st.rerun()
         with m2:
             if st.button(
-                "🗂️ Multi-Site (Versi Saat Ini)",
+                "🗂️ Multi-Site (Data Site Saat Ini)",
                 width="stretch",
                 type=("primary" if st.session_state.app_mode == "multisite" else "secondary"),
                 key="btn_mode_multisite",
